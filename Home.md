@@ -2,6 +2,6 @@
 
 This wiki is to help you use our Capstone project output. It will be laid out like it is in the respository:
 
-* Dashboard
+* [Dashboard](https://github.com/carolynchaves/DSP577-Capstone-Repository-Group-1/wiki/Dashboard)
 * [Data](https://github.com/carolynchaves/DSP577-Capstone-Repository-Group-1/wiki/Data)
 * Notebook
