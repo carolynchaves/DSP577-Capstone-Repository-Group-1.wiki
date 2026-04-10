@@ -1,12 +1,12 @@
 # Welcome to the DSP577-Capstone-Repository-Group-1 wiki!
 
-This wiki is to help you use our Capstone project output. It will be laid out like it is in the respository:
+This wiki is to help you use the Capstone project output. It will be laid out like it is in the repository:
 
 * [Dashboard](https://github.com/carolynchaves/DSP577-Capstone-Repository-Group-1/wiki/Dashboard)
 * [Data](https://github.com/carolynchaves/DSP577-Capstone-Repository-Group-1/wiki/Data)
 * [Notebook](https://github.com/carolynchaves/DSP577-Capstone-Repository-Group-1/wiki/Notebook)
 
-Our research question: How do changes in climate and air quality metrics (e.g., PM2.5, AQI, temperature, extreme weather events) predict respiratory disease rates and heat-related hospital admissions across countries globally?
+The research question: How do changes in climate and air quality metrics (e.g., PM2.5, AQI, temperature, extreme weather events) predict respiratory disease rates and heat-related hospital admissions across countries globally?
 
 Project Aims:
 1. Analyze how environmental factors relate to respiratory health outcomes
