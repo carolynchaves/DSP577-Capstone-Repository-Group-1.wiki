@@ -1,4 +1,4 @@
-## Our Dashboard
+## The Dashboard
 
 Power BI is the dashboard application used for the project.
 
