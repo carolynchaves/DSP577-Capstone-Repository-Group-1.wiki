@@ -1,6 +1,6 @@
 ## The Notebook
 
-The Notebook containing the projects LLMs is on a Python ipynb file. As such it can be run either locally and on hosted sites such as Google Colab or Jupyter. 
+The Notebook containing the project's LLMs is on a Python ipynb file. As such it can be run either locally and on hosted sites such as Google Colab or Jupyter. 
 
 The notebook has 4 phases:
 
