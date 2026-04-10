@@ -1,6 +1,6 @@
 # Welcome to the DSP577-Capstone-Repository-Group-1 wiki!
 
-This wiki is to help you use the Capstone project output. It will be laid out like it is in the repository:
+This wiki is to help in use the Capstone project output. It will be laid out like it is in the repository:
 
 * [Dashboard](https://github.com/carolynchaves/DSP577-Capstone-Repository-Group-1/wiki/Dashboard)
 * [Data](https://github.com/carolynchaves/DSP577-Capstone-Repository-Group-1/wiki/Data)
